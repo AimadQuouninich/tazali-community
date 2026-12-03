@@ -4,7 +4,7 @@ Need help with Tazali or have a question, suggestion, or other inquiry? Reach ou
 
 ## 1. Community support (public)
 
-For general questions, discussions, and ideas, visit the **Discussions** tab in the [Tazali community repository](#).
+For general questions, discussions, and ideas, visit the **Discussions** tab in the [Tazali community repository](https://github.com/AimadQuouninich/tazali-community/discussions).
 
 This public space lets you ask questions, share feedback, and learn from other community members.
 
